@@ -12,9 +12,11 @@ papers actually say.
 | --- | --- |
 | [doi-card](https://github.com/chatgptbyreda-reda/doi-card) | Give it a DOI, get a citation card: authors, journal, year, APA and Vancouver references, and a one-line source credit. |
 | [bibclean](https://github.com/chatgptbyreda-reda/bibclean) | Rebuild a clean BibTeX file from the DOIs in any text or `.bib` file: stable citation keys, LaTeX-safe escaping, nothing invented. |
+| [retraction-check](https://github.com/chatgptbyreda-reda/retraction-check) | Check a DOI or a whole reference list for retractions, expressions of concern and corrections, using Crossref and OpenAlex. |
+| [oa-finder](https://github.com/chatgptbyreda-reda/oa-finder) | Find the legal open-access copy of a paper through Unpaywall: version, licence and link, or an honest closed. |
 
-In progress: a retraction checker, an open-access finder, and a tool that puts a
-claim beside the sentences in the paper that overlap it.
+In progress: a tool that puts a claim beside the sentences in the paper that
+overlap it, and flags numbers in the claim that the paper does not contain.
 
 ## How these are built
 
