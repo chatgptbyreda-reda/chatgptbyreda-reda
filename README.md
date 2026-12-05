@@ -1,0 +1,31 @@
+# DNA Café
+
+Open-source tools for reading, citing and checking the scientific literature.
+
+I make science explainers, mostly about genetics and molecular biology. These
+are the small tools I use so that what goes into a script matches what the
+papers actually say.
+
+## Tools
+
+| Repository | What it does |
+| --- | --- |
+| [doi-card](https://github.com/chatgptbyreda-reda/doi-card) | Give it a DOI, get a citation card: authors, journal, year, APA and Vancouver references, and a one-line source credit. |
+| [bibclean](https://github.com/chatgptbyreda-reda/bibclean) | Rebuild a clean BibTeX file from the DOIs in any text or `.bib` file: stable citation keys, LaTeX-safe escaping, nothing invented. |
+
+In progress: a retraction checker, an open-access finder, and a tool that puts a
+claim beside the sentences in the paper that overlap it.
+
+## How these are built
+
+Plain Python 3, standard library only, no accounts and no API keys. Every tool
+talks to a public API: Crossref for publication metadata, Unpaywall and OpenAlex
+for access and retraction status. When an API does not know something, the tool
+says so rather than guessing.
+
+Each repository has its own README with the exact command to run. Issues and
+pull requests are welcome.
+
+## Licence
+
+MIT.
