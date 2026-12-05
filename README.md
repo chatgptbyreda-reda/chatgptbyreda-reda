@@ -15,7 +15,7 @@ papers actually say.
 | [retraction-check](https://github.com/chatgptbyreda-reda/retraction-check) | Check a DOI or a whole reference list for retractions, expressions of concern and corrections, using Crossref and OpenAlex. |
 | [oa-finder](https://github.com/chatgptbyreda-reda/oa-finder) | Find the legal open-access copy of a paper through Unpaywall: version, licence and link, or an honest closed. |
 | [claim-check](https://github.com/chatgptbyreda-reda/claim-check) | Put a claim beside the abstract sentences that overlap it, and flag numbers in the claim that the paper does not contain. It gives no verdict. |
-| [sysreview](https://github.com/chatgptbyreda-reda/sysreview) | Carry a systematic review from question to manuscript: search strings for PubMed, Scopus and Web of Science, RIS and CSV import, deduplication, PRISMA 2020 counts, an extraction template and RoB 2 / ROBINS-I worksheets, with every step recorded in an append-only audit log. It never makes a screening or extraction decision for you. |
+| [sysreview](https://github.com/chatgptbyreda-reda/sysreview) | Carry a systematic review from question to manuscript: search strings for PubMed, Scopus and Web of Science, RIS and CSV import, deduplication, PRISMA 2020 counts, an extraction template, RoB 2 / ROBINS-I worksheets, random-effects pooling and forest plots, with every step recorded in an append-only audit log. It never makes a screening or extraction decision for you. |
 
 ## How these are built
 
