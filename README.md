@@ -15,8 +15,7 @@ papers actually say.
 | [retraction-check](https://github.com/chatgptbyreda-reda/retraction-check) | Check a DOI or a whole reference list for retractions, expressions of concern and corrections, using Crossref and OpenAlex. |
 | [oa-finder](https://github.com/chatgptbyreda-reda/oa-finder) | Find the legal open-access copy of a paper through Unpaywall: version, licence and link, or an honest closed. |
 
-In progress: a tool that puts a claim beside the sentences in the paper that
-overlap it, and flags numbers in the claim that the paper does not contain.
+| [claim-check](https://github.com/chatgptbyreda-reda/claim-check) | Put a claim beside the abstract sentences that overlap it, and flag numbers in the claim that the paper does not contain. It gives no verdict. |
 
 ## How these are built
 
